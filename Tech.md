@@ -7,3 +7,4 @@
 * I also couldn't find any documentation on this.
 * Agreed, I'll see if I can fix both of these problems
 * Any other ideas would be appreciated.
+* I've got the same exact problem! Did you find a solution, Mr ?
