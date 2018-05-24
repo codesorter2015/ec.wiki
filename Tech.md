@@ -11,3 +11,4 @@
 * I will do some further investigation today, will let you know if I have any luck.
 * I got same issue: Only the transaction appears in the analytics but no products.
 * Did you solve the problem?
+* If someone could please advice, your help would be much appreciated.
