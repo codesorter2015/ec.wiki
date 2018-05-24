@@ -5,3 +5,4 @@
 * You can pass custom metric with measurement protocol using "cm" parameter. Here is the doc for reference. Hope this helps.
 * This seems like a bug to me -- anybody know what's going on?
 * I also couldn't find any documentation on this.
+* Agreed, I'll see if I can fix both of these problems
