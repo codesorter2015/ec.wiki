@@ -3,3 +3,4 @@
 * This is where we finally respond to the click
 * Our function will receive any command event sent from safari, so we need to make sure which one it is and respond accordingly.
 * You can pass custom metric with measurement protocol using "cm" parameter. Here is the doc for reference. Hope this helps.
+* This seems like a bug to me -- anybody know what's going on?
