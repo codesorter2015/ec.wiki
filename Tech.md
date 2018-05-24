@@ -6,3 +6,4 @@
 * This seems like a bug to me -- anybody know what's going on?
 * I also couldn't find any documentation on this.
 * Agreed, I'll see if I can fix both of these problems
+* Any other ideas would be appreciated.
