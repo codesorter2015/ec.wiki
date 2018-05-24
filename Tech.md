@@ -8,3 +8,5 @@
 * Agreed, I'll see if I can fix both of these problems
 * Any other ideas would be appreciated.
 * I've got the same exact problem! Did you find a solution, Mr ?
+* I will do some further investigation today, will let you know if I have any luck.
+* I got same issue: Only the transaction appears in the analytics but no products.
